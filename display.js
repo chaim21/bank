@@ -21,13 +21,7 @@ function showAllCostomers(costomers){
         showOneCostomer(c)
     }
 }
-`===== Statistics =====
-Total Customers: 5
-Active Accounts: 4
-Total Money: 25000
-Average Balance: 5000
-Highest Balance: 12000
-`
+
 function showStatistics(costomers){
     const totalCos = costomers.length
     const active = costomers.filter((c) => c.isActive).length
@@ -46,13 +40,3 @@ Highest Balance: ${highBala}
     
 }
 export {showMenu , showAllCostomers , showOneCostomer , showStatistics}
-const c = {name:"ff",id:1}
-const costomer = JSON.stringify(c);
-console.log(costomer);
-
-var fs = require('fs');
-fs.writeFile("costomers.json", jsonData, function(err) {
-    if (err) {
-        console.log(err);
-    }
-});

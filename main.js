@@ -1,7 +1,7 @@
 import {question,keyInSelect} from 'readline-sync'
 import { showMenu ,showAllCostomers , showOneCostomer , showStatistics } from './display.js';
 import { isPositive } from './validations.js';
-import { writeJson } from './storge.js';
+
 
 function getValue(msg,validation){
     let valid = false;
